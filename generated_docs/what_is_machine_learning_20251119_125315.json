@@ -1,0 +1,232 @@
+{
+  "query": "what is machine learning",
+  "domain": null,
+  "generated_at": "2025-11-19T12:53:15.998057",
+  "strategy": "smart",
+  "segments": [
+    {
+      "id": "wiki_computer_science_algorithm_seg_0",
+      "text": "{{Redirect|Algorithms|the subfield of computer science|Analysis of algorithms|other uses|Algorithm (disambiguation)} In mathematics and computer science, an algorithm ( ) is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation. Algorithms are used as specifications for performing calculations and data processing. More advanced algorithms can use conditionals to divert the code execution through various routes (referred to as automated decision-making) and deduce valid inferences (referred to as automated reasoning). In contrast, a heuristic is an approach to solving problems without well-defined correct or optimal results.",
+      "embedding_id": 0,
+      "metadata": {
+        "doc_id": "wiki_computer_science_algorithm",
+        "doc_title": "Algorithm",
+        "domain": "computer_science",
+        "level": "beginner",
+        "position": 0,
+        "length": 95,
+        "type": "paragraph"
+      },
+      "similarity": 0.41249948740005493
+    },
+    {
+      "id": "wiki_computer_science_algorithm_seg_5",
+      "text": "Boolos, Jeffrey & 1974, 1999 define an algorithm to be an explicit set of instructions for determining an output, that can be followed by a computing machine or a human who could only carry out specific elementary operations on symbols. Most algorithms are intended to be implemented as computer programs. However, algorithms are also implemented by other means, such as in a biological neural network (for example, the human brain performing arithmetic or an insect looking for food), in an electrical circuit, or a mechanical device.",
+      "embedding_id": 5,
+      "metadata": {
+        "doc_id": "wiki_computer_science_algorithm",
+        "doc_title": "Algorithm",
+        "domain": "computer_science",
+        "level": "beginner",
+        "position": 5,
+        "length": 86,
+        "type": "paragraph"
+      },
+      "similarity": 0.4087997078895569
+    },
+    {
+      "id": "wiki_mathematics_probability_seg_6",
+      "text": "The most popular version of subjective probability is Bayesian probability, which includes expert knowledge as well as experimental data to produce probabilities. The expert knowledge is represented by some (subjective) prior probability distribution. These data are incorporated in a likelihood function. The product of the prior and the likelihood, when normalized, results in a posterior probability distribution that incorporates all the information known to date. By Aumann's agreement theorem, Bayesian agents whose prior beliefs are similar will end up with similar posterior beliefs.",
+      "embedding_id": 448,
+      "metadata": {
+        "doc_id": "wiki_mathematics_probability",
+        "doc_title": "Probability",
+        "domain": "mathematics",
+        "level": "intermediate",
+        "position": 6,
+        "length": 83,
+        "type": "paragraph"
+      },
+      "similarity": 0.32894134521484375
+    },
+    {
+      "id": "wiki_computer_science_algorithm_seg_18",
+      "text": "For example, a binary search algorithm (with cost ⁠ O ( log ⁡ n ) {\\displaystyle O(\\log n)} ⁠) outperforms a sequential search (cost ⁠ O ( n ) {\\displaystyle O(n)} ⁠ ) when used for table lookups on sorted lists or arrays. Formal versus empirical The analysis, and study of algorithms is a discipline of computer science. Algorithms are often studied abstractly, without referencing any specific programming language or implementation. Algorithm analysis resembles other mathematical disciplines as it focuses on the algorithm's properties, not implementation.",
+      "embedding_id": 18,
+      "metadata": {
+        "doc_id": "wiki_computer_science_algorithm",
+        "doc_title": "Algorithm",
+        "domain": "computer_science",
+        "level": "beginner",
+        "position": 18,
+        "length": 86,
+        "type": "paragraph"
+      },
+      "similarity": 0.31986507773399353
+    },
+    {
+      "id": "wiki_computer_science_algorithm_seg_1",
+      "text": "For example, although social media recommender systems are commonly called \"algorithms\", they actually rely on heuristics as there is no truly \"correct\" recommendation. As an effective method, an algorithm can be expressed within a finite amount of space and time and in a well-defined formal language for calculating a function. Starting from an initial state and initial input (perhaps empty), the instructions describe a computation that, when executed, proceeds through a finite number of well-defined successive states, eventually producing \"output\" and terminating at a final ending state.",
+      "embedding_id": 1,
+      "metadata": {
+        "doc_id": "wiki_computer_science_algorithm",
+        "doc_title": "Algorithm",
+        "domain": "computer_science",
+        "level": "beginner",
+        "position": 1,
+        "length": 87,
+        "type": "paragraph"
+      },
+      "similarity": 0.3054366111755371
+    }
+  ],
+  "rst_relations": [
+    {
+      "from_segment": "wiki_computer_science_algorithm_seg_0",
+      "to_segment": "wiki_computer_science_algorithm_seg_5",
+      "position": 0,
+      "relation": "elaboration-additional",
+      "confidence": 0.6737482845783234,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "In contrast, a heuristic is an approach to solving problems without well-defined correct or optimal results.",
+        "edu2_start": "Boolos, Jeffrey & 1974, 1999 define an algorithm to be an explicit set of instructions for determining an output,",
+        "edu_relation": "elaboration-additional"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "elaboration-additional",
+          "confiance": 0.47090089321136475,
+          "edu1": "In contrast, a heuristic is an approach to solving problems without well-defined correct or optimal results.",
+          "edu2": "Boolos, Jeffrey & 1974, 1999 define an algorithm to be an explicit set of instructions for determining an output,"
+        },
+        "premiers_mots": {
+          "relation": "elaboration-additional",
+          "confiance": 0.876595675945282
+        },
+        "final": {
+          "relation": "elaboration-additional",
+          "confiance": 0.6737482845783234,
+          "strategie": "hybride"
+        }
+      }
+    },
+    {
+      "from_segment": "wiki_computer_science_algorithm_seg_5",
+      "to_segment": "wiki_mathematics_probability_seg_6",
+      "position": 1,
+      "relation": "elaboration-additional",
+      "confidence": 0.8835028052330017,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "However, algorithms are also implemented by other means, such as in a biological neural network (for example, the human brain performing arithmetic or an insect looking for food), in an electrical circuit, or a mechanical device.",
+        "edu2_start": "The most popular version of subjective probability is Bayesian probability,",
+        "edu_relation": "comparison-contrast"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "comparison-contrast",
+          "confiance": 0.5162855386734009,
+          "edu1": "However, algorithms are also implemented by other means, such as in a biological neural network (for example, the human brain performing arithmetic or an insect looking for food), in an electrical circuit, or a mechanical device.",
+          "edu2": "The most popular version of subjective probability is Bayesian probability,"
+        },
+        "premiers_mots": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9816697835922241
+        },
+        "final": {
+          "relation": "elaboration-additional",
+          "confiance": 0.8835028052330017,
+          "strategie": "hybride"
+        }
+      }
+    },
+    {
+      "from_segment": "wiki_mathematics_probability_seg_6",
+      "to_segment": "wiki_computer_science_algorithm_seg_18",
+      "position": 2,
+      "relation": "causal-cause",
+      "confidence": 0.6080000000000001,
+      "strategy": "hybride",
+      "discourse_marker": "causal-cause",
+      "edu_boundary": {
+        "edu1_end": "By Aumann's agreement theorem, Bayesian agents whose prior beliefs are similar will end up with similar posterior beliefs.",
+        "edu2_start": "For example, a binary search algorithm (with cost ⁠ O ( log ⁡ n ) {\\displaystyle O(\\log n)} ⁠) outperforms a sequential search (cost ⁠ O ( n ) {\\displaystyle O(n)} ⁠ ) when used for table lookups on sorted lists or arrays.",
+        "edu_relation": "temporal-sequence"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": "causal-cause",
+          "confiance": 0.76
+        },
+        "edus_frontiere": {
+          "relation": "temporal-sequence",
+          "confiance": 0.3676333725452423,
+          "edu1": "By Aumann's agreement theorem, Bayesian agents whose prior beliefs are similar will end up with similar posterior beliefs.",
+          "edu2": "For example, a binary search algorithm (with cost ⁠ O ( log ⁡ n ) {\\displaystyle O(\\log n)} ⁠) outperforms a sequential search (cost ⁠ O ( n ) {\\displaystyle O(n)} ⁠ ) when used for table lookups on sorted lists or arrays."
+        },
+        "premiers_mots": {
+          "relation": "elaboration-additional",
+          "confiance": 0.2939380407333374
+        },
+        "final": {
+          "relation": "causal-cause",
+          "confiance": 0.6080000000000001,
+          "strategie": "hybride"
+        }
+      }
+    },
+    {
+      "from_segment": "wiki_computer_science_algorithm_seg_18",
+      "to_segment": "wiki_computer_science_algorithm_seg_1",
+      "position": 3,
+      "relation": "causal-cause",
+      "confidence": 0.6080000000000001,
+      "strategy": "hybride",
+      "discourse_marker": "causal-cause",
+      "edu_boundary": {
+        "edu1_end": "Algorithm analysis resembles other mathematical disciplines as it focuses on the algorithm's properties, not implementation.",
+        "edu2_start": "although social media recommender systems are commonly called \"algorithms\", they actually rely on heuristics as there is no truly \"correct\" recommendation.",
+        "edu_relation": "comparison-contrast"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": "causal-cause",
+          "confiance": 0.76
+        },
+        "edus_frontiere": {
+          "relation": "comparison-contrast",
+          "confiance": 0.6064532995223999,
+          "edu1": "Algorithm analysis resembles other mathematical disciplines as it focuses on the algorithm's properties, not implementation.",
+          "edu2": "although social media recommender systems are commonly called \"algorithms\", they actually rely on heuristics as there is no truly \"correct\" recommendation."
+        },
+        "premiers_mots": {
+          "relation": "elaboration-additional",
+          "confiance": 0.900285005569458
+        },
+        "final": {
+          "relation": "causal-cause",
+          "confiance": 0.6080000000000001,
+          "strategie": "hybride"
+        }
+      }
+    }
+  ],
+  "coherence_score": 0.6933127724528313,
+  "metadata": {
+    "num_segments": 5,
+    "avg_similarity": 0.3551084458827972,
+    "markers_used": 2,
+    "edus_used": 2
+  }
+}

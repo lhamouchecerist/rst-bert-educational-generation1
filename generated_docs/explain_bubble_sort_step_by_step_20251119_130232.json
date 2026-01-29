@@ -1,0 +1,232 @@
+{
+  "query": "explain bubble sort step by step",
+  "domain": null,
+  "generated_at": "2025-11-19T13:02:32.165142",
+  "strategy": "smart",
+  "segments": [
+    {
+      "id": "wiki_computer_science_bubble_sort_seg_0",
+      "text": "Bubble sort, sometimes referred to as sinking sort, is a simple sorting algorithm that repeatedly steps through the input list element by element, comparing the current element with the one after it, swapping their values if needed. These passes through the list are repeated until no swaps have to be performed during a pass, meaning that the list has become fully sorted. The algorithm, which is a comparison sort, is named for the way the larger elements \"bubble\" up to the top of the list.",
+      "embedding_id": 34,
+      "metadata": {
+        "doc_id": "wiki_computer_science_bubble_sort",
+        "doc_title": "Bubble sort",
+        "domain": "computer_science",
+        "level": "beginner",
+        "position": 0,
+        "length": 85,
+        "type": "paragraph"
+      },
+      "similarity": 0.7737525701522827
+    },
+    {
+      "id": "wiki_computer_science_bubble_sort_seg_9",
+      "text": "The algorithm needs one additional whole pass without any swap to know it is sorted. Third pass ( 1 2 4 5 8 ) → ( 1 2 4 5 8 ) ( 1 2 4 5 8 ) → ( 1 2 4 5 8 ) ( 1 2 4 5 8 ) → ( 1 2 4 5 8 ) ( 1 2 4 5 8 ) → ( 1 2 4 5 8 ) Implementation Pseudocode implementation In pseudocode the algorithm can be expressed as (0-based array): Optimizing bubble sort The bubble sort algorithm can be optimized by observing that the n-th pass finds the n-th largest element and puts it into its final place. So, the inner loop can avoid looking at the last n − 1 items when running for the n-th time: More generally, it can happen that more than one element is placed in their final position on a single pass.",
+      "embedding_id": 43,
+      "metadata": {
+        "doc_id": "wiki_computer_science_bubble_sort",
+        "doc_title": "Bubble sort",
+        "domain": "computer_science",
+        "level": "beginner",
+        "position": 9,
+        "length": 158,
+        "type": "paragraph"
+      },
+      "similarity": 0.6425804495811462
+    },
+    {
+      "id": "wiki_computer_science_sorting_algorithm_seg_2",
+      "text": "Bubble sort was analyzed as early as 1956. Asymptotically optimal algorithms have been known since the mid-20th century – new algorithms are still being invented, with the widely used Timsort dating to 2002, and the library sort being first published in 2006. Comparison sorting algorithms have a fundamental requirement of Ω(n log n) comparisons (some input sequences will require a multiple of n log n comparisons, where n is the number of elements in the array to be sorted). Algorithms not based on comparisons, such as counting sort, can have better performance.",
+      "embedding_id": 111,
+      "metadata": {
+        "doc_id": "wiki_computer_science_sorting_algorithm",
+        "doc_title": "Sorting algorithm",
+        "domain": "computer_science",
+        "level": "intermediate",
+        "position": 2,
+        "length": 92,
+        "type": "paragraph"
+      },
+      "similarity": 0.6638932824134827
+    },
+    {
+      "id": "wiki_computer_science_bubble_sort_seg_12",
+      "text": "Donald Knuth, in The Art of Computer Programming, concluded that \"the bubble sort seems to have nothing to recommend it, except a catchy name and the fact that it leads to some interesting theoretical problems\", some of which he then discusses. Bubble sort is asymptotically equivalent in running time to insertion sort in the worst case, but the two algorithms differ greatly in the number of swaps necessary. Experimental results such as those of Astrachan have also shown that insertion sort performs considerably better even on random lists.",
+      "embedding_id": 46,
+      "metadata": {
+        "doc_id": "wiki_computer_science_bubble_sort",
+        "doc_title": "Bubble sort",
+        "domain": "computer_science",
+        "level": "beginner",
+        "position": 12,
+        "length": 88,
+        "type": "paragraph"
+      },
+      "similarity": 0.5770240426063538
+    },
+    {
+      "id": "wiki_computer_science_bubble_sort_seg_14",
+      "text": "For example, it is used in a polygon filling algorithm, where bounding lines are sorted by their x coordinate at a specific scan line (a line parallel to the x axis) and with incrementing y their order changes (two elements are swapped) only at intersections of two lines. Bubble sort is a stable sort algorithm, like insertion sort. Variations Odd–even sort is a parallel version of bubble sort, for message passing systems. Passes can be from right to left, rather than left to right.",
+      "embedding_id": 48,
+      "metadata": {
+        "doc_id": "wiki_computer_science_bubble_sort",
+        "doc_title": "Bubble sort",
+        "domain": "computer_science",
+        "level": "beginner",
+        "position": 14,
+        "length": 84,
+        "type": "paragraph"
+      },
+      "similarity": 0.6526147127151489
+    }
+  ],
+  "rst_relations": [
+    {
+      "from_segment": "wiki_computer_science_bubble_sort_seg_0",
+      "to_segment": "wiki_computer_science_bubble_sort_seg_9",
+      "position": 0,
+      "relation": "elaboration-additional",
+      "confidence": 0.9259633719921112,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "which is a comparison sort, is named for the way the larger elements \"bubble\" up to the top of the list.",
+        "edu2_start": "The algorithm needs one additional whole pass without any swap to know it is sorted.",
+        "edu_relation": "elaboration-additional"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9313917756080627,
+          "edu1": "which is a comparison sort, is named for the way the larger elements \"bubble\" up to the top of the list.",
+          "edu2": "The algorithm needs one additional whole pass without any swap to know it is sorted."
+        },
+        "premiers_mots": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9205349683761597
+        },
+        "final": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9259633719921112,
+          "strategie": "hybride"
+        }
+      }
+    },
+    {
+      "from_segment": "wiki_computer_science_bubble_sort_seg_9",
+      "to_segment": "wiki_computer_science_sorting_algorithm_seg_2",
+      "position": 1,
+      "relation": "context-background",
+      "confidence": 0.8794410526752472,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "More generally, it can happen that more than one element is placed in their final position on a single pass.",
+        "edu2_start": "Bubble sort was analyzed as early as 1956.",
+        "edu_relation": "context-background"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "context-background",
+          "confiance": 0.8988668918609619,
+          "edu1": "More generally, it can happen that more than one element is placed in their final position on a single pass.",
+          "edu2": "Bubble sort was analyzed as early as 1956."
+        },
+        "premiers_mots": {
+          "relation": "context-background",
+          "confiance": 0.8600152134895325
+        },
+        "final": {
+          "relation": "context-background",
+          "confiance": 0.8794410526752472,
+          "strategie": "hybride"
+        }
+      }
+    },
+    {
+      "from_segment": "wiki_computer_science_sorting_algorithm_seg_2",
+      "to_segment": "wiki_computer_science_bubble_sort_seg_12",
+      "position": 2,
+      "relation": "elaboration-additional",
+      "confidence": 0.8374056637287141,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "Algorithms not based on comparisons, such as counting sort, can have better performance.",
+        "edu2_start": "Donald Knuth, in The Art of Computer Programming, concluded that \"the bubble sort seems to have nothing to recommend it, except a catchy name and the fact that it leads to some interesting theoretical problems\", some of which he then discusses.",
+        "edu_relation": "elaboration-additional"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9304507374763489,
+          "edu1": "Algorithms not based on comparisons, such as counting sort, can have better performance.",
+          "edu2": "Donald Knuth, in The Art of Computer Programming, concluded that \"the bubble sort seems to have nothing to recommend it, except a catchy name and the fact that it leads to some interesting theoretical problems\", some of which he then discusses."
+        },
+        "premiers_mots": {
+          "relation": "attribution-positive",
+          "confiance": 0.33762043714523315
+        },
+        "final": {
+          "relation": "elaboration-additional",
+          "confiance": 0.8374056637287141,
+          "strategie": "hybride"
+        }
+      }
+    },
+    {
+      "from_segment": "wiki_computer_science_bubble_sort_seg_12",
+      "to_segment": "wiki_computer_science_bubble_sort_seg_14",
+      "position": 3,
+      "relation": "causal-cause",
+      "confidence": 0.6080000000000001,
+      "strategy": "hybride",
+      "discourse_marker": "causal-cause",
+      "edu_boundary": {
+        "edu1_end": "Experimental results such as those of Astrachan have also shown that insertion sort performs considerably better even on random lists.",
+        "edu2_start": "For example, it is used in a polygon filling algorithm,",
+        "edu_relation": "elaboration-additional"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": "causal-cause",
+          "confiance": 0.76
+        },
+        "edus_frontiere": {
+          "relation": "elaboration-additional",
+          "confiance": 0.7515497803688049,
+          "edu1": "Experimental results such as those of Astrachan have also shown that insertion sort performs considerably better even on random lists.",
+          "edu2": "For example, it is used in a polygon filling algorithm,"
+        },
+        "premiers_mots": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9669823050498962
+        },
+        "final": {
+          "relation": "causal-cause",
+          "confiance": 0.6080000000000001,
+          "strategie": "hybride"
+        }
+      }
+    }
+  ],
+  "coherence_score": 0.8127025220990182,
+  "metadata": {
+    "num_segments": 5,
+    "avg_similarity": 0.6619730114936828,
+    "markers_used": 1,
+    "edus_used": 3
+  }
+}

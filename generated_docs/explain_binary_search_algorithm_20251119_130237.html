@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>explain binary search algorithm</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        .query {
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .metadata {
+            font-size: 14px;
+            opacity: 0.9;
+            margin-top: 10px;
+        }
+        .coherence {
+            background: rgba(255,255,255,0.2);
+            padding: 10px 20px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .segment {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .segment-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        .segment-number {
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+        .similarity {
+            background: #e8f5e9;
+            color: #2e7d32;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .segment-content {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #333;
+        }
+        .rst-relation {
+            background: #fff3e0;
+            border-left: 4px solid #ff9800;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        .rst-type {
+            font-weight: bold;
+            color: #e65100;
+        }
+        .rst-marker {
+            background: #fce4ec;
+            color: #c2185b;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 12px;
+            margin-left: 10px;
+        }
+        .segment-meta {
+            font-size: 12px;
+            color: #999;
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="query">explain binary search algorithm</div>
+        <div class="metadata">
+            2025-11-19T13:02:37.542402 | Strategy: smart
+        </div>
+        <div class="coherence">
+            🎯 RCS: 0.840
+        </div>
+    </div>
+
+    <div class="segment">
+        <div class="segment-header">
+            <span class="segment-number">Segment 1</span>
+            <span class="similarity">Sim: 0.738</span>
+        </div>
+        <div class="segment-content">The binary search tree and B-tree data structures are based on binary search. Algorithm Binary search works on sorted arrays. Binary search begins by comparing an element in the middle of the array with the target value. If the target value matches the element, its position in the array is returned. If the target value is less than the element, the search continues in the lower half of the array. If the target value is greater than the element, the search continues in the upper half of the array.</div>
+        <div class="segment-meta">
+            📚 Binary search | 
+            🏷️ computer_science | 
+            📏 89 words
+        </div>
+    </div>
+
+    <div class="rst-relation">
+        <span class="rst-type">➜ elaboration-additional</span>
+        <span style="color:#666;font-size:12px;margin-left:10px;">(conf: 0.918)</span>
+        
+    </div>
+
+    <div class="segment">
+        <div class="segment-header">
+            <span class="segment-number">Segment 2</span>
+            <span class="similarity">Sim: 0.553</span>
+        </div>
+        <div class="segment-content">Binary search repeatedly divides the search interval in half (recursive case) until the target is found or the interval is empty (base cases). Recursive data types Many computer programs must process or generate an arbitrarily large quantity of data. Recursion is a technique for representing data whose exact size is unknown to the programmer: the programmer can specify this data with a self-referential definition. There are two types of self-referential definitions: inductive and coinductive definitions. Inductively defined data An inductively defined recursive data definition is one that specifies how to construct instances of the data.</div>
+        <div class="segment-meta">
+            📚 Recursion (computer science) | 
+            🏷️ computer_science | 
+            📏 95 words
+        </div>
+    </div>
+
+    <div class="rst-relation">
+        <span class="rst-type">➜ elaboration-additional</span>
+        <span style="color:#666;font-size:12px;margin-left:10px;">(conf: 0.942)</span>
+        
+    </div>
+
+    <div class="segment">
+        <div class="segment-header">
+            <span class="segment-number">Segment 3</span>
+            <span class="similarity">Sim: 0.600</span>
+        </div>
+        <div class="segment-content">Now A m = T {\displaystyle A_{m}=T} , the search is done; return m {\displaystyle m} . This iterative procedure keeps track of the search boundaries with the two variables L {\displaystyle L} and R {\displaystyle R} . The procedure may be expressed in pseudocode as follows, where the variable names and types remain the same as above, floor is the floor function, and unsuccessful refers to a specific value that conveys the failure of the search. function binary_search(A, n, T) is L := 0 R := n − 1 while L ≤ R do m := L + floor((R - L) / 2) if A[m] < T then L := m + 1 else if A[m] > T then R := m − 1 else: return m return unsuccessful Alternatively, the algorithm may take the ceiling of R − L 2 {\displaystyle {\frac {R-L}{2}}} .</div>
+        <div class="segment-meta">
+            📚 Binary search | 
+            🏷️ computer_science | 
+            📏 146 words
+        </div>
+    </div>
+
+    <div class="rst-relation">
+        <span class="rst-type">➜ contingency-condition</span>
+        <span style="color:#666;font-size:12px;margin-left:10px;">(conf: 0.810)</span>
+        <span class="rst-marker">Marker: contingency-condition</span>
+    </div>
+
+    <div class="segment">
+        <div class="segment-header">
+            <span class="segment-number">Segment 4</span>
+            <span class="similarity">Sim: 0.635</span>
+        </div>
+        <div class="segment-content">If the search ends with the remaining half being empty, the target is not in the array. Binary search runs in logarithmic time in the worst case, making O ( log ⁡ n ) {\displaystyle O(\log n)} comparisons, where n {\displaystyle n} is the number of elements in the array. Binary search is faster than linear search except for small arrays. However, the array must be sorted first to be able to apply binary search. There are specialized data structures designed for fast searching, such as hash tables, that can be searched more efficiently than binary search.</div>
+        <div class="segment-meta">
+            📚 Binary search | 
+            🏷️ computer_science | 
+            📏 97 words
+        </div>
+    </div>
+
+    <div class="rst-relation">
+        <span class="rst-type">➜ elaboration-additional</span>
+        <span style="color:#666;font-size:12px;margin-left:10px;">(conf: 0.691)</span>
+        
+    </div>
+
+    <div class="segment">
+        <div class="segment-header">
+            <span class="segment-number">Segment 5</span>
+            <span class="similarity">Sim: 0.672</span>
+        </div>
+        <div class="segment-content">In computer science, binary search, also known as half-interval search, logarithmic search, or binary chop, is a search algorithm that finds the position of a target value within a sorted array. Binary search compares the target value to the middle element of the array. If they are not equal, the half in which the target cannot lie is eliminated and the search continues on the remaining half, again taking the middle element to compare to the target value, and repeating this until the target value is found.</div>
+        <div class="segment-meta">
+            📚 Binary search | 
+            🏷️ computer_science | 
+            📏 87 words
+        </div>
+    </div>
+
+</body>
+</html>

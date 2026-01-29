@@ -1,0 +1,232 @@
+{
+  "query": "how does quicksort work",
+  "domain": null,
+  "generated_at": "2025-11-19T13:02:35.658915",
+  "strategy": "smart",
+  "segments": [
+    {
+      "id": "wiki_computer_science_quicksort_seg_8",
+      "text": "Algorithm Quicksort is a type of divide-and-conquer algorithm for sorting an array, based on a partitioning routine; the details of this partitioning can vary somewhat, so that quicksort is really a family of closely related algorithms. Applied to a range of at least two elements, partitioning produces a division into two consecutive non empty sub-ranges, in such a way that no element of the first sub-range is greater than any element of the second sub-range. After applying this partition, quicksort then recursively sorts the sub-ranges, possibly after excluding from them an element at the point of division that is at this point known to be already in its final location.",
+      "embedding_id": 142,
+      "metadata": {
+        "doc_id": "wiki_computer_science_quicksort",
+        "doc_title": "Quicksort",
+        "domain": "computer_science",
+        "level": "intermediate",
+        "position": 8,
+        "length": 110,
+        "type": "paragraph"
+      },
+      "similarity": 0.8456467390060425
+    },
+    {
+      "id": "wiki_computer_science_quicksort_seg_9",
+      "text": "Due to its recursive nature, quicksort (like the partition routine) has to be formulated so as to be callable for a range within a larger array, even if the ultimate goal is to sort a complete array. The steps for in-place quicksort are: If the range has fewer than two elements, return immediately as there is nothing to do. Possibly for other very short lengths a special-purpose sorting method is applied and the remainder of these steps skipped. Otherwise pick a value, called a pivot, that occurs in the range (the precise manner of choosing depends on the partition routine, and can involve randomness).",
+      "embedding_id": 143,
+      "metadata": {
+        "doc_id": "wiki_computer_science_quicksort",
+        "doc_title": "Quicksort",
+        "domain": "computer_science",
+        "level": "intermediate",
+        "position": 9,
+        "length": 104,
+        "type": "paragraph"
+      },
+      "similarity": 0.7813965082168579
+    },
+    {
+      "id": "wiki_computer_science_quicksort_seg_5",
+      "text": "The ALGOL code is published in Communications of the ACM (CACM), Volume 4, Issue 7 July 1961, pp 321 Algorithm 63: partition and Algorithm 64: Quicksort. Quicksort gained widespread adoption, appearing, for example, in Unix as the default library sort subroutine. Hence, it lent its name to the C standard library subroutine qsort and in the reference implementation of Java. Robert Sedgewick's PhD thesis in 1975 is considered a milestone in the study of Quicksort where he resolved many open problems related to the analysis of various pivot selection schemes including Samplesort, adaptive partitioning by Van Emden as well as derivation of expected number of comparisons and swaps.",
+      "embedding_id": 139,
+      "metadata": {
+        "doc_id": "wiki_computer_science_quicksort",
+        "doc_title": "Quicksort",
+        "domain": "computer_science",
+        "level": "intermediate",
+        "position": 5,
+        "length": 108,
+        "type": "paragraph"
+      },
+      "similarity": 0.6862310767173767
+    },
+    {
+      "id": "wiki_computer_science_quicksort_seg_0",
+      "text": "Quicksort is an efficient, general-purpose sorting algorithm. Quicksort was developed by British computer scientist Tony Hoare in 1959 and published in 1961. It is still a commonly used algorithm for sorting. Overall, it is slightly faster than merge sort and heapsort for randomized data, particularly on larger distributions. Quicksort is a divide-and-conquer algorithm. It works by selecting a \"pivot\" element from the array and partitioning the other elements into two sub-arrays, according to whether they are less than or greater than the pivot.",
+      "embedding_id": 134,
+      "metadata": {
+        "doc_id": "wiki_computer_science_quicksort",
+        "doc_title": "Quicksort",
+        "domain": "computer_science",
+        "level": "intermediate",
+        "position": 0,
+        "length": 83,
+        "type": "paragraph"
+      },
+      "similarity": 0.7560551166534424
+    },
+    {
+      "id": "wiki_computer_science_quicksort_seg_2",
+      "text": "Most implementations of quicksort are not stable, meaning that the relative order of equal sort items is not preserved. Mathematical analysis of quicksort shows that, on average, the algorithm takes O ( n log ⁡ n ) {\\displaystyle O(n\\log {n})} comparisons to sort n items. In the worst case, it makes O ( n 2 ) {\\displaystyle O(n^{2})} comparisons. History The quicksort algorithm was developed in 1959 by Tony Hoare while he was a visiting student at Moscow State University.",
+      "embedding_id": 136,
+      "metadata": {
+        "doc_id": "wiki_computer_science_quicksort",
+        "doc_title": "Quicksort",
+        "domain": "computer_science",
+        "level": "intermediate",
+        "position": 2,
+        "length": 80,
+        "type": "paragraph"
+      },
+      "similarity": 0.7459250092506409
+    }
+  ],
+  "rst_relations": [
+    {
+      "from_segment": "wiki_computer_science_quicksort_seg_8",
+      "to_segment": "wiki_computer_science_quicksort_seg_9",
+      "position": 0,
+      "relation": "causal-cause",
+      "confidence": 0.82,
+      "strategy": "hybride",
+      "discourse_marker": "causal-cause",
+      "edu_boundary": {
+        "edu1_end": "After applying this partition, quicksort then recursively sorts the sub-ranges, possibly after excluding from them an element at the point of division that is at this point known to be already in its final location.",
+        "edu2_start": "Due to its recursive nature, quicksort (like the partition routine) has to be formulated so as to be callable for a range within a larger array, even if the ultimate goal is to sort a complete array.",
+        "edu_relation": "comparison-contrast"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": "causal-cause",
+          "confiance": 0.82
+        },
+        "edus_frontiere": {
+          "relation": "comparison-contrast",
+          "confiance": 0.2967844009399414,
+          "edu1": "After applying this partition, quicksort then recursively sorts the sub-ranges, possibly after excluding from them an element at the point of division that is at this point known to be already in its final location.",
+          "edu2": "Due to its recursive nature, quicksort (like the partition routine) has to be formulated so as to be callable for a range within a larger array, even if the ultimate goal is to sort a complete array."
+        },
+        "premiers_mots": {
+          "relation": "elaboration-additional",
+          "confiance": 0.39267203211784363
+        },
+        "final": {
+          "relation": "causal-cause",
+          "confiance": 0.82,
+          "strategie": "hybride"
+        }
+      }
+    },
+    {
+      "from_segment": "wiki_computer_science_quicksort_seg_9",
+      "to_segment": "wiki_computer_science_quicksort_seg_5",
+      "position": 1,
+      "relation": "elaboration-additional",
+      "confidence": 0.9692404866218567,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "that occurs in the range (the precise manner of choosing depends on the partition routine, and can involve randomness).",
+        "edu2_start": "The ALGOL code is published in Communications of the ACM (CACM), Volume 4, Issue 7 July 1961, pp 321 Algorithm 63: partition and Algorithm 64:",
+        "edu_relation": "elaboration-additional"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9675827622413635,
+          "edu1": "that occurs in the range (the precise manner of choosing depends on the partition routine, and can involve randomness).",
+          "edu2": "The ALGOL code is published in Communications of the ACM (CACM), Volume 4, Issue 7 July 1961, pp 321 Algorithm 63: partition and Algorithm 64:"
+        },
+        "premiers_mots": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9708982110023499
+        },
+        "final": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9692404866218567,
+          "strategie": "hybride"
+        }
+      }
+    },
+    {
+      "from_segment": "wiki_computer_science_quicksort_seg_5",
+      "to_segment": "wiki_computer_science_quicksort_seg_0",
+      "position": 2,
+      "relation": "elaboration-additional",
+      "confidence": 0.8023966133594513,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "Robert Sedgewick's PhD thesis in 1975 is considered a milestone in the study of Quicksort where he resolved many open problems related to the analysis of various pivot selection schemes including Samplesort, adaptive partitioning by Van Emden as well as derivation of expected number of comparisons and swaps.",
+        "edu2_start": "Quicksort is an efficient, general-purpose sorting algorithm.",
+        "edu_relation": "context-background"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "context-background",
+          "confiance": 0.4507770836353302,
+          "edu1": "Robert Sedgewick's PhD thesis in 1975 is considered a milestone in the study of Quicksort where he resolved many open problems related to the analysis of various pivot selection schemes including Samplesort, adaptive partitioning by Van Emden as well as derivation of expected number of comparisons and swaps.",
+          "edu2": "Quicksort is an efficient, general-purpose sorting algorithm."
+        },
+        "premiers_mots": {
+          "relation": "elaboration-additional",
+          "confiance": 0.8915517926216125
+        },
+        "final": {
+          "relation": "elaboration-additional",
+          "confiance": 0.8023966133594513,
+          "strategie": "hybride"
+        }
+      }
+    },
+    {
+      "from_segment": "wiki_computer_science_quicksort_seg_0",
+      "to_segment": "wiki_computer_science_quicksort_seg_2",
+      "position": 3,
+      "relation": "elaboration-additional",
+      "confidence": 0.5250174701213837,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "It works by selecting a \"pivot\" element from the array and partitioning the other elements into two sub-arrays, according to whether they are less than or greater than the pivot.",
+        "edu2_start": "Most implementations of quicksort are not stable, meaning that the relative order of equal sort items is not preserved.",
+        "edu_relation": "elaboration-additional"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "elaboration-additional",
+          "confiance": 0.5833527445793152,
+          "edu1": "It works by selecting a \"pivot\" element from the array and partitioning the other elements into two sub-arrays, according to whether they are less than or greater than the pivot.",
+          "edu2": "Most implementations of quicksort are not stable, meaning that the relative order of equal sort items is not preserved."
+        },
+        "premiers_mots": {
+          "relation": "comparison-contrast",
+          "confiance": 0.23429656028747559
+        },
+        "final": {
+          "relation": "elaboration-additional",
+          "confiance": 0.5250174701213837,
+          "strategie": "hybride"
+        }
+      }
+    }
+  ],
+  "coherence_score": 0.7791636425256729,
+  "metadata": {
+    "num_segments": 5,
+    "avg_similarity": 0.763050889968872,
+    "markers_used": 1,
+    "edus_used": 3
+  }
+}

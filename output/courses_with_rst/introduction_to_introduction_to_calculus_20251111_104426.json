@@ -1,0 +1,659 @@
+{
+  "title": "Introduction to Introduction To Calculus",
+  "query": "introduction to calculus",
+  "level": "beginner",
+  "domain": "mathematics",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Chapter 1: Arithmetic Number",
+      "theme": "Arithmetic Number",
+      "coherence": 0.6651661992073059,
+      "rst_structure": [
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9382776021957397,
+          "nucleus": "left"
+        },
+        {
+          "relation": "context-background",
+          "confidence": 0.6559465527534485,
+          "nucleus": "right"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.7240262031555176,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9191356301307678,
+          "nucleus": "left"
+        },
+        {
+          "relation": "context-background",
+          "confidence": 0.6559465527534485,
+          "nucleus": "right"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.7240262031555176,
+          "nucleus": "left"
+        },
+        {
+          "relation": "context-background",
+          "confidence": 0.46385622024536133,
+          "nucleus": "right"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.7887086272239685,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9801632761955261,
+          "nucleus": "left"
+        }
+      ],
+      "sections": [
+        {
+          "id": "1.1",
+          "title": "Arithmetic operations form the basis of many branches...",
+          "content": "Arithmetic operations form the basis of many branches of mathematics, such as algebra, calculus, and statistics. They play a similar role in the sciences, like physics and economics. Arithmetic is present in many aspects of daily life, for example, to calculate change while shopping or to manage personal finances. It is one of the earliest forms of mathematics education that students encounter. Its cognitive and conceptual foundations are studied by psychology and philosophy. The practice of arithmetic is at least thousands and possibly tens of thousands of years old.",
+          "similarity": 0.2725938856601715,
+          "source": "Arithmetic",
+          "rst_relations": [
+            {
+              "source_idx": 1,
+              "target_idx": 2,
+              "relation": "elaboration-additional",
+              "confidence": 0.9382776021957397,
+              "nucleus": "left"
+            },
+            {
+              "source_idx": 2,
+              "target_idx": 3,
+              "relation": "context-background",
+              "confidence": 0.6559465527534485,
+              "nucleus": "right"
+            }
+          ]
+        },
+        {
+          "id": "1.2",
+          "title": "The 18th and 19th centuries saw the development...",
+          "content": "The 18th and 19th centuries saw the development of modern number theory and the formulation of axiomatic foundations of arithmetic. In the 20th century, the emergence of electronic calculators and computers revolutionized the accuracy and speed with which arithmetic calculations could be performed. Definition, etymology, and related fields Arithmetic is the fundamental branch of mathematics that studies numbers and their operations. In particular, it deals with numerical calculations using the arithmetic operations of addition, subtraction, multiplication, and division. In a wider sense, it also includes exponentiation, extraction of roots, and logarithm.",
+          "similarity": 0.25170716643333435,
+          "source": "Arithmetic",
+          "rst_relations": [
+            {
+              "source_idx": 3,
+              "target_idx": 4,
+              "relation": "elaboration-additional",
+              "confidence": 0.7240262031555176,
+              "nucleus": "left"
+            },
+            {
+              "source_idx": 4,
+              "target_idx": 5,
+              "relation": "elaboration-additional",
+              "confidence": 0.9191356301307678,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "1.3",
+          "title": "Ancient civilizations like the Egyptians and the Sumerians...",
+          "content": "Ancient civilizations like the Egyptians and the Sumerians invented numeral systems to solve practical arithmetic problems in about 3000 BCE. Starting in the 7th and 6th centuries BCE, the ancient Greeks initiated a more abstract study of numbers and introduced the method of rigorous mathematical proofs. The ancient Indians developed the concept of zero and the decimal system, which Arab mathematicians further refined and spread to the Western world during the medieval period. The first mechanical calculators were invented in the 17th century.",
+          "similarity": 0.2149098962545395,
+          "source": "Arithmetic",
+          "rst_relations": [
+            {
+              "source_idx": 2,
+              "target_idx": 3,
+              "relation": "context-background",
+              "confidence": 0.6559465527534485,
+              "nucleus": "right"
+            },
+            {
+              "source_idx": 3,
+              "target_idx": 4,
+              "relation": "elaboration-additional",
+              "confidence": 0.7240262031555176,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "1.4",
+          "title": "When understood in a wider sense, it also...",
+          "content": "When understood in a wider sense, it also includes the study of how the concept of numbers developed, the analysis of properties of and relations between numbers, and the examination of the axiomatic structure of arithmetic operations. Arithmetic is closely related to number theory and some authors use the terms as synonyms. However, in a more specific sense, number theory is restricted to the study of integers and focuses on their properties and relationships such as divisibility, factorization, and primality.",
+          "similarity": 0.16891330480575562,
+          "source": "Arithmetic",
+          "rst_relations": [
+            {
+              "source_idx": 5,
+              "target_idx": 6,
+              "relation": "context-background",
+              "confidence": 0.46385622024536133,
+              "nucleus": "right"
+            },
+            {
+              "source_idx": 6,
+              "target_idx": 7,
+              "relation": "elaboration-additional",
+              "confidence": 0.7887086272239685,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "1.5",
+          "title": "Arithmetic is an elementary branch of mathematics that...",
+          "content": "Arithmetic is an elementary branch of mathematics that deals with numerical operations like addition, subtraction, multiplication, and division. In a wider sense, it also includes exponentiation, extraction of roots, and taking logarithms. Arithmetic systems can be distinguished based on the type of numbers they operate on. Integer arithmetic is about calculations with positive and negative integers. Rational number arithmetic involves operations on fractions of integers. Real number arithmetic is about calculations with real numbers, which include both rational and irrational numbers.",
+          "similarity": 0.15041325986385345,
+          "source": "Arithmetic",
+          "rst_relations": [
+            {
+              "source_idx": 0,
+              "target_idx": 1,
+              "relation": "elaboration-additional",
+              "confidence": 0.9801632761955261,
+              "nucleus": "left"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Chapter 2: {\\Displaystyle Algebra",
+      "theme": "{\\Displaystyle Algebra",
+      "coherence": 0.5960723161697388,
+      "rst_structure": [
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9650940299034119,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.8691114187240601,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9730268120765686,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9545044302940369,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9759252071380615,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.7752969264984131,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.7972603440284729,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9650940299034119,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9682602882385254,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.6397008895874023,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9648006558418274,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9544055461883545,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.7752969264984131,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9730268120765686,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.6754027009010315,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.71379154920578,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9786713123321533,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.6025131344795227,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9648006558418274,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9718063473701477,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9704909324645996,
+          "nucleus": "left"
+        },
+        {
+          "relation": "comparison-contrast",
+          "confidence": 0.7483426332473755,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.3249850273132324,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.6397008895874023,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9682602882385254,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.9759252071380615,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.8691114187240601,
+          "nucleus": "left"
+        },
+        {
+          "relation": "elaboration-additional",
+          "confidence": 0.6754027009010315,
+          "nucleus": "left"
+        }
+      ],
+      "sections": [
+        {
+          "id": "2.1",
+          "title": "The goal of these steps is usually to...",
+          "content": "The goal of these steps is usually to isolate the variable one is interested in on one side, a process known as solving the equation for that variable. For example, the equation x − 7 = 4 {\\displaystyle x-7=4} can be solved for x {\\displaystyle x} by adding 7 to both sides, which isolates x {\\displaystyle x} on the left side and results in the equation ⁠ x = 11 {\\displaystyle x=11} ⁠. There are many other techniques used to solve equations.",
+          "similarity": 0.26005151867866516,
+          "source": "Algebra",
+          "rst_relations": [
+            {
+              "source_idx": 14,
+              "target_idx": 15,
+              "relation": "elaboration-additional",
+              "confidence": 0.9650940299034119,
+              "nucleus": "left"
+            },
+            {
+              "source_idx": 15,
+              "target_idx": 16,
+              "relation": "elaboration-additional",
+              "confidence": 0.8691114187240601,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "2.2",
+          "title": "Algebra explores the laws, general characteristics, and types...",
+          "content": "Algebra explores the laws, general characteristics, and types of algebraic structures. Within certain algebraic structures, it examines the use of variables in equations and how to manipulate these equations. Algebra is often understood as a generalization of arithmetic. Arithmetic studies operations like addition, subtraction, multiplication, and division, in a particular domain of numbers, such as the real numbers. Elementary algebra constitutes the first level of abstraction. Like arithmetic, it restricts itself to specific types of numbers and operations. It generalizes these operations by allowing indefinite quantities in the form of variables in addition to numbers.",
+          "similarity": 0.23843100666999817,
+          "source": "Algebra",
+          "rst_relations": [
+            {
+              "source_idx": 3,
+              "target_idx": 4,
+              "relation": "elaboration-additional",
+              "confidence": 0.9730268120765686,
+              "nucleus": "left"
+            },
+            {
+              "source_idx": 4,
+              "target_idx": 5,
+              "relation": "elaboration-additional",
+              "confidence": 0.9545044302940369,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "2.3",
+          "title": "It distinguishes between different types of algebraic structures,...",
+          "content": "It distinguishes between different types of algebraic structures, such as groups, rings, and fields, based on the number of operations they use and the laws they follow, called axioms. Universal algebra and category theory provide general frameworks to investigate abstract patterns that characterize different classes of algebraic structures. Algebraic methods were first studied in the ancient period to solve specific problems in fields like geometry. Subsequent mathematicians examined general techniques to solve equations independent of their specific applications. They described equations and their solutions using words and abbreviations until the 16th and 17th centuries when a rigorous symbolic formalism was developed.",
+          "similarity": 0.228671595454216,
+          "source": "Algebra",
+          "rst_relations": [
+            {
+              "source_idx": 1,
+              "target_idx": 2,
+              "relation": "elaboration-additional",
+              "confidence": 0.9759252071380615,
+              "nucleus": "left"
+            },
+            {
+              "source_idx": 2,
+              "target_idx": 3,
+              "relation": "elaboration-additional",
+              "confidence": 0.7752969264984131,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "2.4",
+          "title": "The main goal of elementary algebra is to...",
+          "content": "The main goal of elementary algebra is to determine the values for which a statement is true. This can be achieved by transforming and manipulating statements according to certain rules. A key principle guiding this process is that whatever operation is applied to one side of an equation also needs to be done to the other side. For example, if one subtracts 5 from the left side of an equation one also needs to subtract 5 from the right side to balance both sides.",
+          "similarity": 0.21702933311462402,
+          "source": "Algebra",
+          "rst_relations": [
+            {
+              "source_idx": 13,
+              "target_idx": 14,
+              "relation": "elaboration-additional",
+              "confidence": 0.7972603440284729,
+              "nucleus": "left"
+            },
+            {
+              "source_idx": 14,
+              "target_idx": 15,
+              "relation": "elaboration-additional",
+              "confidence": 0.9650940299034119,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "2.5",
+          "title": "Algebra is a branch of mathematics that deals...",
+          "content": "Algebra is a branch of mathematics that deals with abstract systems, known as algebraic structures, and the manipulation of expressions within those systems. It is a generalization of arithmetic that introduces variables and algebraic operations other than the standard arithmetic operations, such as addition and multiplication. Elementary algebra is the main form of algebra taught in schools. It examines mathematical statements using variables for unspecified values and seeks to determine for which values the statements are true. To do so, it uses different methods of transforming equations to isolate variables.",
+          "similarity": 0.21177034080028534,
+          "source": "Algebra",
+          "rst_relations": [
+            {
+              "source_idx": 0,
+              "target_idx": 1,
+              "relation": "elaboration-additional",
+              "confidence": 0.9682602882385254,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "2.6",
+          "title": "The word entered the English language in the...",
+          "content": "The word entered the English language in the 16th century from Italian, Spanish, and medieval Latin. Initially, its meaning was restricted to the theory of equations, that is, to the art of manipulating polynomial equations in view of solving them. This changed in the 19th century when the scope of algebra broadened to cover the study of diverse types of algebraic operations and structures together with their underlying axioms, the laws they follow. Major branches Elementary algebra Elementary algebra, also called school algebra, college algebra, and classical algebra, is the oldest and most basic form of algebra.",
+          "similarity": 0.20341064035892487,
+          "source": "Algebra",
+          "rst_relations": [
+            {
+              "source_idx": 6,
+              "target_idx": 7,
+              "relation": "elaboration-additional",
+              "confidence": 0.6397008895874023,
+              "nucleus": "left"
+            },
+            {
+              "source_idx": 7,
+              "target_idx": 8,
+              "relation": "elaboration-additional",
+              "confidence": 0.9648006558418274,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "2.7",
+          "title": "The graph encompasses the totality of ( x...",
+          "content": "The graph encompasses the totality of ( x , y ) {\\displaystyle (x,y)} -pairs that solve the equation. Polynomials A polynomial is an expression consisting of one or more terms that are added or subtracted from each other, like ⁠ x 4 + 3 x y 2 + 5 x 3 − 1 {\\displaystyle x^{4}+3xy^{2}+5x^{3}-1} ⁠. Each term is either a constant, a variable, or a product of a constant and variables. Each variable can be raised to a positive integer power.",
+          "similarity": 0.20154356956481934,
+          "source": "Algebra",
+          "rst_relations": [
+            {
+              "source_idx": 18,
+              "target_idx": 19,
+              "relation": "elaboration-additional",
+              "confidence": 0.9544055461883545,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "2.8",
+          "title": "In the mid-19th century, the scope of algebra...",
+          "content": "In the mid-19th century, the scope of algebra broadened beyond a theory of equations to cover diverse types of algebraic operations and structures. Algebra is relevant to many branches of mathematics, such as geometry, topology, number theory, and calculus, and other fields of inquiry, like logic and the empirical sciences. Definition and etymology Algebra is the branch of mathematics that studies algebraic structures and the operations they use. An algebraic structure is a non-empty set of mathematical objects, such as the integers, together with algebraic operations defined on that set, like addition and multiplication.",
+          "similarity": 0.19674307107925415,
+          "source": "Algebra",
+          "rst_relations": [
+            {
+              "source_idx": 2,
+              "target_idx": 3,
+              "relation": "elaboration-additional",
+              "confidence": 0.7752969264984131,
+              "nucleus": "left"
+            },
+            {
+              "source_idx": 3,
+              "target_idx": 4,
+              "relation": "elaboration-additional",
+              "confidence": 0.9730268120765686,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "2.9",
+          "title": "For example, if one knows that y =...",
+          "content": "For example, if one knows that y = 3 x {\\displaystyle y=3x} then one can simplify the expression 7 x y {\\displaystyle 7xy} to arrive at ⁠ 21 x 2 {\\displaystyle 21x^{2}} ⁠. In a similar way, if one knows the value of one variable one may be able to use it to determine the value of other variables. Algebraic equations can be interpreted geometrically to describe spatial figures in the form of a graph. To do so, the different variables in the equation are understood as coordinates and the values that solve the equation are interpreted as points of a graph.",
+          "similarity": 0.19583114981651306,
+          "source": "Algebra",
+          "rst_relations": [
+            {
+              "source_idx": 16,
+              "target_idx": 17,
+              "relation": "elaboration-additional",
+              "confidence": 0.6754027009010315,
+              "nucleus": "left"
+            },
+            {
+              "source_idx": 17,
+              "target_idx": 18,
+              "relation": "elaboration-additional",
+              "confidence": 0.71379154920578,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "2.10",
+          "title": "Algebraic expressions are formed by using arithmetic operations...",
+          "content": "Algebraic expressions are formed by using arithmetic operations to combine variables and numbers. By convention, the lowercase letters ⁠ x {\\displaystyle x} ⁠, ⁠ y {\\displaystyle y} ⁠, and z {\\displaystyle z} represent variables. In some cases, subscripts are added to distinguish variables, as in ⁠ x 1 {\\displaystyle x_{1}} ⁠, ⁠ x 2 {\\displaystyle x_{2}} ⁠, and ⁠ x 3 {\\displaystyle x_{3}} ⁠. The lowercase letters ⁠ a {\\displaystyle a} ⁠, ⁠ b {\\displaystyle b} ⁠, and c {\\displaystyle c} are usually used for constants and coefficients.",
+          "similarity": 0.17548058927059174,
+          "source": "Algebra",
+          "rst_relations": [
+            {
+              "source_idx": 9,
+              "target_idx": 10,
+              "relation": "elaboration-additional",
+              "confidence": 0.9786713123321533,
+              "nucleus": "left"
+            },
+            {
+              "source_idx": 10,
+              "target_idx": 11,
+              "relation": "elaboration-additional",
+              "confidence": 0.6025131344795227,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "2.11",
+          "title": "It is a generalization of arithmetic that relies...",
+          "content": "It is a generalization of arithmetic that relies on variables and examines how mathematical statements may be transformed. Arithmetic is the study of numerical operations and investigates how numbers are combined and transformed using the arithmetic operations of addition, subtraction, multiplication, division, exponentiation, extraction of roots, and logarithm. For example, the operation of addition combines two numbers, called the addends, into a third number, called the sum, as in 2 + 5 = 7 {\\displaystyle 2+5=7} . Elementary algebra relies on the same operations while allowing variables in addition to regular numbers.",
+          "similarity": 0.16846252977848053,
+          "source": "Algebra",
+          "rst_relations": [
+            {
+              "source_idx": 7,
+              "target_idx": 8,
+              "relation": "elaboration-additional",
+              "confidence": 0.9648006558418274,
+              "nucleus": "left"
+            },
+            {
+              "source_idx": 8,
+              "target_idx": 9,
+              "relation": "elaboration-additional",
+              "confidence": 0.9718063473701477,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "2.12",
+          "title": "This can be expressed using the equals sign...",
+          "content": "This can be expressed using the equals sign (⁠ = {\\displaystyle =} ⁠), as in ⁠ 5 x 2 + 6 x = 3 y + 4 {\\displaystyle 5x^{2}+6x=3y+4} ⁠. Inequations involve a different type of comparison, saying that the two sides are different. This can be expressed using symbols such as the less-than sign (⁠ < {\\displaystyle <} ⁠), the greater-than sign (⁠ > {\\displaystyle >} ⁠), and the inequality sign (⁠ ≠ {\\displaystyle \\neq } ⁠). Unlike other expressions, statements can be true or false, and their truth value usually depends on the values of the variables.",
+          "similarity": 0.15189313888549805,
+          "source": "Algebra",
+          "rst_relations": [
+            {
+              "source_idx": 11,
+              "target_idx": 12,
+              "relation": "elaboration-additional",
+              "confidence": 0.9704909324645996,
+              "nucleus": "left"
+            },
+            {
+              "source_idx": 12,
+              "target_idx": 13,
+              "relation": "comparison-contrast",
+              "confidence": 0.7483426332473755,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "2.13",
+          "title": "When used as a countable noun, an algebra...",
+          "content": "When used as a countable noun, an algebra is a specific type of algebraic structure that involves a vector space equipped with a certain type of binary operation, a bilinear map. Depending on the context, \"algebra\" can also refer to other algebraic structures, like a Lie algebra or an associative algebra. The word algebra comes from the Arabic term الجبر (al-jabr), which originally referred to the surgical treatment of bonesetting. In the 9th century, the term received a mathematical meaning when Muhammad ibn Musa al-Khwarizmi employed it to name a method for transforming equations and used it in the title of his treatise al-Kitāb al-Mukhtaṣar fī Ḥisāb al-Jabr wal-Muqābalah [The Compendious Book on Calculation by Completion and Balancing] which was translated into Latin as Liber Algebrae et Almucabola.",
+          "similarity": 0.13827599585056305,
+          "source": "Algebra",
+          "rst_relations": [
+            {
+              "source_idx": 5,
+              "target_idx": 6,
+              "relation": "elaboration-additional",
+              "confidence": 0.3249850273132324,
+              "nucleus": "left"
+            },
+            {
+              "source_idx": 6,
+              "target_idx": 7,
+              "relation": "elaboration-additional",
+              "confidence": 0.6397008895874023,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "2.14",
+          "title": "Linear algebra is a closely related field that...",
+          "content": "Linear algebra is a closely related field that investigates linear equations and combinations of them called systems of linear equations. It provides methods to find the values that solve all equations in the system at the same time, and to study the set of these solutions. Abstract algebra studies algebraic structures, which consist of a set of mathematical objects together with one or several operations defined on that set. It is a generalization of elementary and linear algebra since it allows mathematical objects other than numbers and non-arithmetic operations.",
+          "similarity": 0.13725653290748596,
+          "source": "Algebra",
+          "rst_relations": [
+            {
+              "source_idx": 0,
+              "target_idx": 1,
+              "relation": "elaboration-additional",
+              "confidence": 0.9682602882385254,
+              "nucleus": "left"
+            },
+            {
+              "source_idx": 1,
+              "target_idx": 2,
+              "relation": "elaboration-additional",
+              "confidence": 0.9759252071380615,
+              "nucleus": "left"
+            }
+          ]
+        },
+        {
+          "id": "2.15",
+          "title": "Simplification is employed to replace a complicated expression...",
+          "content": "Simplification is employed to replace a complicated expression with an equivalent simpler one. For example, the expression 7 x − 3 x {\\displaystyle 7x-3x} can be replaced with the expression 4 x {\\displaystyle 4x} since 7 x − 3 x = ( 7 − 3 ) x = 4 x {\\displaystyle 7x-3x=(7-3)x=4x} by the distributive property. For statements with several variables, substitution is a common technique to replace one variable with an equivalent expression that does not use this variable.",
+          "similarity": 0.13369010388851166,
+          "source": "Algebra",
+          "rst_relations": [
+            {
+              "source_idx": 15,
+              "target_idx": 16,
+              "relation": "elaboration-additional",
+              "confidence": 0.8691114187240601,
+              "nucleus": "left"
+            },
+            {
+              "source_idx": 16,
+              "target_idx": 17,
+              "relation": "elaboration-additional",
+              "confidence": 0.6754027009010315,
+              "nucleus": "left"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "total_chapters": 2,
+    "total_sections": 20,
+    "avg_coherence": 0.6306192576885223,
+    "generation_date": "2025-11-11T10:44:26.027213",
+    "rst_enabled": true
+  }
+}

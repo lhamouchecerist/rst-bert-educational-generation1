@@ -1,0 +1,62 @@
+{
+  "tests_passed": 4,
+  "tests_failed": 0,
+  "details": [
+    {
+      "test": "Corpus Loading",
+      "status": "PASS"
+    },
+    {
+      "test": "RST Relations Quality",
+      "status": "PASS"
+    },
+    {
+      "test": "Semantic Index",
+      "status": "PASS"
+    },
+    {
+      "test": "Performance",
+      "status": "PASS"
+    }
+  ],
+  "corpus": {
+    "documents": 30,
+    "segments": 567,
+    "relations": 511
+  },
+  "rst_quality": {
+    "avg_confidence": 0.7664086987244406,
+    "std_confidence": 0.20827916344617378,
+    "num_types": 13,
+    "top_relations": [
+      [
+        "elaboration-additional",
+        406
+      ],
+      [
+        "context-background",
+        31
+      ],
+      [
+        "comparison-contrast",
+        25
+      ],
+      [
+        "contingency-condition",
+        16
+      ],
+      [
+        "explanation-evidence",
+        10
+      ]
+    ]
+  },
+  "semantic_index": {
+    "size": 567,
+    "embedding_dim": 384
+  },
+  "performance": {
+    "load_time": 0.006375789642333984,
+    "access_time": 0.0
+  }
+}

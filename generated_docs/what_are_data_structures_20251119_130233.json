@@ -1,0 +1,232 @@
+{
+  "query": "what are data structures",
+  "domain": null,
+  "generated_at": "2025-11-19T13:02:33.821241",
+  "strategy": "smart",
+  "segments": [
+    {
+      "id": "wiki_computer_science_data_structure_seg_0",
+      "text": "In computer science, a data structure is a data organization and storage format that is usually chosen for efficient access to data. More precisely, a data structure is a collection of data values, the relationships among them, and the functions or operations that can be applied to the data, i.e., it is an algebraic structure about data. Usage Data structures serve as the basis for abstract data types (ADT). The ADT defines the logical form of the data type. The data structure implements the physical form of the data type.",
+      "embedding_id": 20,
+      "metadata": {
+        "doc_id": "wiki_computer_science_data_structure",
+        "doc_title": "Data structure",
+        "domain": "computer_science",
+        "level": "beginner",
+        "position": 0,
+        "length": 90,
+        "type": "paragraph"
+      },
+      "similarity": 0.8647229671478271
+    },
+    {
+      "id": "wiki_computer_science_data_structure_seg_2",
+      "text": "Data structures can be used to organize the storage and retrieval of data stored in both main memory and secondary memory. Implementation Data structures can be implemented using a variety of programming languages and techniques, but they all share the common goal of efficiently organizing and storing data. Data structures are generally based on the ability of a computer to fetch and store data at any place in its memory, specified by a pointer—a bit string, representing a memory address, that can be itself stored in memory and manipulated by the program.",
+      "embedding_id": 22,
+      "metadata": {
+        "doc_id": "wiki_computer_science_data_structure",
+        "doc_title": "Data structure",
+        "domain": "computer_science",
+        "level": "beginner",
+        "position": 2,
+        "length": 92,
+        "type": "paragraph"
+      },
+      "similarity": 0.7744175791740417
+    },
+    {
+      "id": "wiki_computer_science_data_structure_seg_1",
+      "text": "Various types of data structures are suited to different kinds of applications, and some are highly defined to specific tasks. For example, relational databases commonly use B-tree indice for data retrieval, while compiler implementations usually use hash tables to look up identifiers. Data structures provide a means to manage large amounts of data efficiently for uses such as large databases and internet indexing services. Usually, efficient data structures are key to designing efficient algorithms. Some formal design methods and programming languages emphasize data structures, rather than algorithms, as the key organizing factor in software design.",
+      "embedding_id": 21,
+      "metadata": {
+        "doc_id": "wiki_computer_science_data_structure",
+        "doc_title": "Data structure",
+        "domain": "computer_science",
+        "level": "beginner",
+        "position": 1,
+        "length": 95,
+        "type": "paragraph"
+      },
+      "similarity": 0.7483910918235779
+    },
+    {
+      "id": "wiki_computer_science_array_(data_structure)_seg_1",
+      "text": "The simplest type of data structure is a linear array, also called a one-dimensional array. For example, an array of ten 32-bit (4-byte) integer variables, with indices 0 through 9, may be stored as ten words at memory addresses 2000, 2004, 2008, ..., 2036, (in hexadecimal: 0x7D0, 0x7D4, 0x7D8, ..., 0x7F4) so that the element with index i has the address 2000 + (i × 4). The memory address of the first element of an array is called first address, foundation address, or base address.",
+      "embedding_id": 50,
+      "metadata": {
+        "doc_id": "wiki_computer_science_array_(data_structure)",
+        "doc_title": "Array (data structure)",
+        "domain": "computer_science",
+        "level": "beginner",
+        "position": 1,
+        "length": 85,
+        "type": "paragraph"
+      },
+      "similarity": 0.6531540155410767
+    },
+    {
+      "id": "wiki_computer_science_data_structure_seg_4",
+      "text": "The efficiency of a data structure cannot be analyzed separately from those operations. This observation motivates the theoretical concept of an abstract data type, a data structure that is defined indirectly by the operations that may be performed on it, and the mathematical properties of those operations (including their space and time cost). Examples There are numerous types of data structures, generally built upon simpler primitive data types. Well known examples are: An array is a number of elements in a specific order, typically all of the same type (depending on the language, individual elements may either all be forced to be the same type, or may be of almost any type).",
+      "embedding_id": 24,
+      "metadata": {
+        "doc_id": "wiki_computer_science_data_structure",
+        "doc_title": "Data structure",
+        "domain": "computer_science",
+        "level": "beginner",
+        "position": 4,
+        "length": 112,
+        "type": "paragraph"
+      },
+      "similarity": 0.725601315498352
+    }
+  ],
+  "rst_relations": [
+    {
+      "from_segment": "wiki_computer_science_data_structure_seg_0",
+      "to_segment": "wiki_computer_science_data_structure_seg_2",
+      "position": 0,
+      "relation": "elaboration-additional",
+      "confidence": 0.9747464656829834,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "The data structure implements the physical form of the data type.",
+        "edu2_start": "Data structures can be used to organize the storage and retrieval of data stored in both main memory and secondary memory.",
+        "edu_relation": "elaboration-additional"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9699099659919739,
+          "edu1": "The data structure implements the physical form of the data type.",
+          "edu2": "Data structures can be used to organize the storage and retrieval of data stored in both main memory and secondary memory."
+        },
+        "premiers_mots": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9795829653739929
+        },
+        "final": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9747464656829834,
+          "strategie": "hybride"
+        }
+      }
+    },
+    {
+      "from_segment": "wiki_computer_science_data_structure_seg_2",
+      "to_segment": "wiki_computer_science_data_structure_seg_1",
+      "position": 1,
+      "relation": "elaboration-additional",
+      "confidence": 0.9443119168281555,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "that can be itself stored in memory and manipulated by the program.",
+        "edu2_start": "Various types of data structures are suited to different kinds of applications, and some are highly defined to specific tasks.",
+        "edu_relation": "elaboration-additional"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9451190233230591,
+          "edu1": "that can be itself stored in memory and manipulated by the program.",
+          "edu2": "Various types of data structures are suited to different kinds of applications, and some are highly defined to specific tasks."
+        },
+        "premiers_mots": {
+          "relation": "elaboration-additional",
+          "confiance": 0.943504810333252
+        },
+        "final": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9443119168281555,
+          "strategie": "hybride"
+        }
+      }
+    },
+    {
+      "from_segment": "wiki_computer_science_data_structure_seg_1",
+      "to_segment": "wiki_computer_science_array_(data_structure)_seg_1",
+      "position": 2,
+      "relation": "elaboration-additional",
+      "confidence": 0.9373636245727539,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "Some formal design methods and programming languages emphasize data structures, rather than algorithms, as the key organizing factor in software design.",
+        "edu2_start": "The simplest type of data structure is a linear array, also called a one-dimensional array.",
+        "edu_relation": "elaboration-additional"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9469695687294006,
+          "edu1": "Some formal design methods and programming languages emphasize data structures, rather than algorithms, as the key organizing factor in software design.",
+          "edu2": "The simplest type of data structure is a linear array, also called a one-dimensional array."
+        },
+        "premiers_mots": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9277576804161072
+        },
+        "final": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9373636245727539,
+          "strategie": "hybride"
+        }
+      }
+    },
+    {
+      "from_segment": "wiki_computer_science_array_(data_structure)_seg_1",
+      "to_segment": "wiki_computer_science_data_structure_seg_4",
+      "position": 3,
+      "relation": "elaboration-additional",
+      "confidence": 0.7554197907447815,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "The memory address of the first element of an array is called first address, foundation address, or base address.",
+        "edu2_start": "The efficiency of a data structure cannot be analyzed separately from those operations.",
+        "edu_relation": "elaboration-additional"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "elaboration-additional",
+          "confiance": 0.8468348383903503,
+          "edu1": "The memory address of the first element of an array is called first address, foundation address, or base address.",
+          "edu2": "The efficiency of a data structure cannot be analyzed separately from those operations."
+        },
+        "premiers_mots": {
+          "relation": "elaboration-additional",
+          "confiance": 0.6640047430992126
+        },
+        "final": {
+          "relation": "elaboration-additional",
+          "confiance": 0.7554197907447815,
+          "strategie": "hybride"
+        }
+      }
+    }
+  ],
+  "coherence_score": 0.9029604494571686,
+  "metadata": {
+    "num_segments": 5,
+    "avg_similarity": 0.7532573938369751,
+    "markers_used": 0,
+    "edus_used": 4
+  }
+}

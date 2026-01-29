@@ -1,0 +1,232 @@
+{
+  "query": "explain sorting algorithms",
+  "domain": null,
+  "generated_at": "2025-11-19T12:53:15.538356",
+  "strategy": "smart",
+  "segments": [
+    {
+      "id": "wiki_computer_science_sorting_algorithm_seg_0",
+      "text": "In computer science, a sorting algorithm is an algorithm that puts elements of a list into an order. The most frequently used orders are numerical order and lexicographical order, and either ascending or descending. Efficient sorting is important for optimizing the efficiency of other algorithms (such as search and merge algorithms) that require input data to be in sorted lists. Sorting is also often useful for canonicalizing data and for producing human-readable output. Formally, the output of any sorting algorithm must satisfy two conditions: The output is in monotonic order (each element is no smaller/larger than the previous element, according to the required order).",
+      "embedding_id": 109,
+      "metadata": {
+        "doc_id": "wiki_computer_science_sorting_algorithm",
+        "doc_title": "Sorting algorithm",
+        "domain": "computer_science",
+        "level": "intermediate",
+        "position": 0,
+        "length": 104,
+        "type": "paragraph"
+      },
+      "similarity": 0.8100847005844116
+    },
+    {
+      "id": "wiki_computer_science_sorting_algorithm_seg_1",
+      "text": "The output is a permutation (a reordering, yet retaining all of the original elements) of the input. Although some algorithms are designed for sequential access, the highest-performing algorithms assume data is stored in a data structure which allows random access. History and concepts From the beginning of computing, the sorting problem has attracted a great deal of research, perhaps due to the complexity of solving it efficiently despite its simple, familiar statement. Among the authors of early sorting algorithms around 1951 was Betty Holberton, who worked on ENIAC and UNIVAC.",
+      "embedding_id": 110,
+      "metadata": {
+        "doc_id": "wiki_computer_science_sorting_algorithm",
+        "doc_title": "Sorting algorithm",
+        "domain": "computer_science",
+        "level": "intermediate",
+        "position": 1,
+        "length": 90,
+        "type": "paragraph"
+      },
+      "similarity": 0.7061176300048828
+    },
+    {
+      "id": "wiki_computer_science_sorting_algorithm_seg_9",
+      "text": "More formally, the data being sorted can be represented as a record or tuple of values, and the part of the data that is used for sorting is called the key. In the card example, cards are represented as a record (rank, suit), and the key is the rank. A sorting algorithm is stable if whenever there are two records R and S with the same key, and R appears before S in the original list, then R will always appear before S in the sorted list.",
+      "embedding_id": 118,
+      "metadata": {
+        "doc_id": "wiki_computer_science_sorting_algorithm",
+        "doc_title": "Sorting algorithm",
+        "domain": "computer_science",
+        "level": "intermediate",
+        "position": 9,
+        "length": 87,
+        "type": "paragraph"
+      },
+      "similarity": 0.6694883108139038
+    },
+    {
+      "id": "wiki_computer_science_sorting_algorithm_seg_16",
+      "text": "These sorts are usually described for educational purposes to demonstrate how the run time of algorithms is estimated. The following table describes some sorting algorithms that are impractical for real-life use in traditional software contexts due to extremely poor performance or specialized hardware requirements. Theoretical computer scientists have invented other sorting algorithms that provide better than O(n log n) time complexity assuming certain constraints, including: Thorup's algorithm, a randomized integer sorting algorithm, taking O(n log log n) time and O(n) space.",
+      "embedding_id": 125,
+      "metadata": {
+        "doc_id": "wiki_computer_science_sorting_algorithm",
+        "doc_title": "Sorting algorithm",
+        "domain": "computer_science",
+        "level": "intermediate",
+        "position": 16,
+        "length": 81,
+        "type": "paragraph"
+      },
+      "similarity": 0.6919593811035156
+    },
+    {
+      "id": "wiki_computer_science_bubble_sort_seg_0",
+      "text": "Bubble sort, sometimes referred to as sinking sort, is a simple sorting algorithm that repeatedly steps through the input list element by element, comparing the current element with the one after it, swapping their values if needed. These passes through the list are repeated until no swaps have to be performed during a pass, meaning that the list has become fully sorted. The algorithm, which is a comparison sort, is named for the way the larger elements \"bubble\" up to the top of the list.",
+      "embedding_id": 34,
+      "metadata": {
+        "doc_id": "wiki_computer_science_bubble_sort",
+        "doc_title": "Bubble sort",
+        "domain": "computer_science",
+        "level": "beginner",
+        "position": 0,
+        "length": 85,
+        "type": "paragraph"
+      },
+      "similarity": 0.6781705617904663
+    }
+  ],
+  "rst_relations": [
+    {
+      "from_segment": "wiki_computer_science_sorting_algorithm_seg_0",
+      "to_segment": "wiki_computer_science_sorting_algorithm_seg_1",
+      "position": 0,
+      "relation": "elaboration-additional",
+      "confidence": 0.8707703590393067,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "The output is in monotonic order (each element is no smaller/larger than the previous element, according to the required order).",
+        "edu2_start": "The output is a permutation (a reordering, yet retaining all of the original elements) of the input.",
+        "edu_relation": "elaboration-additional"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9675226211547852,
+          "edu1": "The output is in monotonic order (each element is no smaller/larger than the previous element, according to the required order).",
+          "edu2": "The output is a permutation (a reordering, yet retaining all of the original elements) of the input."
+        },
+        "premiers_mots": {
+          "relation": "comparison-contrast",
+          "confiance": 0.8644465804100037
+        },
+        "final": {
+          "relation": "elaboration-additional",
+          "confiance": 0.8707703590393067,
+          "strategie": "hybride"
+        }
+      }
+    },
+    {
+      "from_segment": "wiki_computer_science_sorting_algorithm_seg_1",
+      "to_segment": "wiki_computer_science_sorting_algorithm_seg_9",
+      "position": 1,
+      "relation": "elaboration-additional",
+      "confidence": 0.951097309589386,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "who worked on ENIAC and UNIVAC.",
+        "edu2_start": "More formally, the data being sorted can be represented as a record or tuple of values, and the part of the data that is used for sorting is called the key.",
+        "edu_relation": "elaboration-additional"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9709770679473877,
+          "edu1": "who worked on ENIAC and UNIVAC.",
+          "edu2": "More formally, the data being sorted can be represented as a record or tuple of values, and the part of the data that is used for sorting is called the key."
+        },
+        "premiers_mots": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9312175512313843
+        },
+        "final": {
+          "relation": "elaboration-additional",
+          "confiance": 0.951097309589386,
+          "strategie": "hybride"
+        }
+      }
+    },
+    {
+      "from_segment": "wiki_computer_science_sorting_algorithm_seg_9",
+      "to_segment": "wiki_computer_science_sorting_algorithm_seg_16",
+      "position": 2,
+      "relation": "elaboration-additional",
+      "confidence": 0.8820113360881806,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "A sorting algorithm is stable if whenever there are two records R and S with the same key, and R appears before S in the original list, then R will always appear before S in the sorted list.",
+        "edu2_start": "These sorts are usually described for educational purposes to demonstrate how the run time of algorithms is estimated.",
+        "edu_relation": "elaboration-additional"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9800125956535339,
+          "edu1": "A sorting algorithm is stable if whenever there are two records R and S with the same key, and R appears before S in the original list, then R will always appear before S in the sorted list.",
+          "edu2": "These sorts are usually described for educational purposes to demonstrate how the run time of algorithms is estimated."
+        },
+        "premiers_mots": {
+          "relation": "explanation-evidence",
+          "confiance": 0.25624239444732666
+        },
+        "final": {
+          "relation": "elaboration-additional",
+          "confiance": 0.8820113360881806,
+          "strategie": "hybride"
+        }
+      }
+    },
+    {
+      "from_segment": "wiki_computer_science_sorting_algorithm_seg_16",
+      "to_segment": "wiki_computer_science_bubble_sort_seg_0",
+      "position": 3,
+      "relation": "elaboration-additional",
+      "confidence": 0.9310520589351654,
+      "strategy": "hybride",
+      "discourse_marker": null,
+      "edu_boundary": {
+        "edu1_end": "Thorup's algorithm, a randomized integer sorting algorithm, taking O(n log log n) time and O(n) space.",
+        "edu2_start": "Bubble sort, sometimes referred to as sinking sort, is a simple sorting algorithm that repeatedly steps through the input list element by element, comparing the current element with the one after it, swapping their values if needed.",
+        "edu_relation": "elaboration-additional"
+      },
+      "details": {
+        "marqueurs": {
+          "relation": null,
+          "confiance": 0.0
+        },
+        "edus_frontiere": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9323274493217468,
+          "edu1": "Thorup's algorithm, a randomized integer sorting algorithm, taking O(n log log n) time and O(n) space.",
+          "edu2": "Bubble sort, sometimes referred to as sinking sort, is a simple sorting algorithm that repeatedly steps through the input list element by element, comparing the current element with the one after it, swapping their values if needed."
+        },
+        "premiers_mots": {
+          "relation": "elaboration-additional",
+          "confiance": 0.929776668548584
+        },
+        "final": {
+          "relation": "elaboration-additional",
+          "confiance": 0.9310520589351654,
+          "strategie": "hybride"
+        }
+      }
+    }
+  ],
+  "coherence_score": 0.9087327659130097,
+  "metadata": {
+    "num_segments": 5,
+    "avg_similarity": 0.711164116859436,
+    "markers_used": 0,
+    "edus_used": 4
+  }
+}

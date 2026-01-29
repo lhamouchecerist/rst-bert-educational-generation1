@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>how does quicksort work</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        .query {
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .metadata {
+            font-size: 14px;
+            opacity: 0.9;
+            margin-top: 10px;
+        }
+        .coherence {
+            background: rgba(255,255,255,0.2);
+            padding: 10px 20px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .segment {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .segment-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        .segment-number {
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+        .similarity {
+            background: #e8f5e9;
+            color: #2e7d32;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .segment-content {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #333;
+        }
+        .rst-relation {
+            background: #fff3e0;
+            border-left: 4px solid #ff9800;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        .rst-type {
+            font-weight: bold;
+            color: #e65100;
+        }
+        .rst-marker {
+            background: #fce4ec;
+            color: #c2185b;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 12px;
+            margin-left: 10px;
+        }
+        .segment-meta {
+            font-size: 12px;
+            color: #999;
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="query">how does quicksort work</div>
+        <div class="metadata">
+            2025-11-19T13:02:35.658915 | Strategy: smart
+        </div>
+        <div class="coherence">
+            🎯 RCS: 0.779
+        </div>
+    </div>
+
+    <div class="segment">
+        <div class="segment-header">
+            <span class="segment-number">Segment 1</span>
+            <span class="similarity">Sim: 0.846</span>
+        </div>
+        <div class="segment-content">Algorithm Quicksort is a type of divide-and-conquer algorithm for sorting an array, based on a partitioning routine; the details of this partitioning can vary somewhat, so that quicksort is really a family of closely related algorithms. Applied to a range of at least two elements, partitioning produces a division into two consecutive non empty sub-ranges, in such a way that no element of the first sub-range is greater than any element of the second sub-range. After applying this partition, quicksort then recursively sorts the sub-ranges, possibly after excluding from them an element at the point of division that is at this point known to be already in its final location.</div>
+        <div class="segment-meta">
+            📚 Quicksort | 
+            🏷️ computer_science | 
+            📏 110 words
+        </div>
+    </div>
+
+    <div class="rst-relation">
+        <span class="rst-type">➜ causal-cause</span>
+        <span style="color:#666;font-size:12px;margin-left:10px;">(conf: 0.820)</span>
+        <span class="rst-marker">Marker: causal-cause</span>
+    </div>
+
+    <div class="segment">
+        <div class="segment-header">
+            <span class="segment-number">Segment 2</span>
+            <span class="similarity">Sim: 0.781</span>
+        </div>
+        <div class="segment-content">Due to its recursive nature, quicksort (like the partition routine) has to be formulated so as to be callable for a range within a larger array, even if the ultimate goal is to sort a complete array. The steps for in-place quicksort are: If the range has fewer than two elements, return immediately as there is nothing to do. Possibly for other very short lengths a special-purpose sorting method is applied and the remainder of these steps skipped. Otherwise pick a value, called a pivot, that occurs in the range (the precise manner of choosing depends on the partition routine, and can involve randomness).</div>
+        <div class="segment-meta">
+            📚 Quicksort | 
+            🏷️ computer_science | 
+            📏 104 words
+        </div>
+    </div>
+
+    <div class="rst-relation">
+        <span class="rst-type">➜ elaboration-additional</span>
+        <span style="color:#666;font-size:12px;margin-left:10px;">(conf: 0.969)</span>
+        
+    </div>
+
+    <div class="segment">
+        <div class="segment-header">
+            <span class="segment-number">Segment 3</span>
+            <span class="similarity">Sim: 0.686</span>
+        </div>
+        <div class="segment-content">The ALGOL code is published in Communications of the ACM (CACM), Volume 4, Issue 7 July 1961, pp 321 Algorithm 63: partition and Algorithm 64: Quicksort. Quicksort gained widespread adoption, appearing, for example, in Unix as the default library sort subroutine. Hence, it lent its name to the C standard library subroutine qsort and in the reference implementation of Java. Robert Sedgewick's PhD thesis in 1975 is considered a milestone in the study of Quicksort where he resolved many open problems related to the analysis of various pivot selection schemes including Samplesort, adaptive partitioning by Van Emden as well as derivation of expected number of comparisons and swaps.</div>
+        <div class="segment-meta">
+            📚 Quicksort | 
+            🏷️ computer_science | 
+            📏 108 words
+        </div>
+    </div>
+
+    <div class="rst-relation">
+        <span class="rst-type">➜ elaboration-additional</span>
+        <span style="color:#666;font-size:12px;margin-left:10px;">(conf: 0.802)</span>
+        
+    </div>
+
+    <div class="segment">
+        <div class="segment-header">
+            <span class="segment-number">Segment 4</span>
+            <span class="similarity">Sim: 0.756</span>
+        </div>
+        <div class="segment-content">Quicksort is an efficient, general-purpose sorting algorithm. Quicksort was developed by British computer scientist Tony Hoare in 1959 and published in 1961. It is still a commonly used algorithm for sorting. Overall, it is slightly faster than merge sort and heapsort for randomized data, particularly on larger distributions. Quicksort is a divide-and-conquer algorithm. It works by selecting a "pivot" element from the array and partitioning the other elements into two sub-arrays, according to whether they are less than or greater than the pivot.</div>
+        <div class="segment-meta">
+            📚 Quicksort | 
+            🏷️ computer_science | 
+            📏 83 words
+        </div>
+    </div>
+
+    <div class="rst-relation">
+        <span class="rst-type">➜ elaboration-additional</span>
+        <span style="color:#666;font-size:12px;margin-left:10px;">(conf: 0.525)</span>
+        
+    </div>
+
+    <div class="segment">
+        <div class="segment-header">
+            <span class="segment-number">Segment 5</span>
+            <span class="similarity">Sim: 0.746</span>
+        </div>
+        <div class="segment-content">Most implementations of quicksort are not stable, meaning that the relative order of equal sort items is not preserved. Mathematical analysis of quicksort shows that, on average, the algorithm takes O ( n log ⁡ n ) {\displaystyle O(n\log {n})} comparisons to sort n items. In the worst case, it makes O ( n 2 ) {\displaystyle O(n^{2})} comparisons. History The quicksort algorithm was developed in 1959 by Tony Hoare while he was a visiting student at Moscow State University.</div>
+        <div class="segment-meta">
+            📚 Quicksort | 
+            🏷️ computer_science | 
+            📏 80 words
+        </div>
+    </div>
+
+</body>
+</html>

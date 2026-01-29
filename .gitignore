@@ -1,0 +1,3 @@
+bert_rst_fused_model/*.safetensors
+bert_rst_fused_model/*.bin
+*.safetensors

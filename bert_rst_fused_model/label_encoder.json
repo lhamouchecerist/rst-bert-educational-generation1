@@ -1,0 +1,28 @@
+{
+  "classes": [
+    "adversative-antithesis",
+    "adversative-concession",
+    "attribution-negative",
+    "attribution-positive",
+    "causal-cause",
+    "causal-result",
+    "comparison-contrast",
+    "context-background",
+    "context-circumstance",
+    "contingency-condition",
+    "elaboration-additional",
+    "evaluation-comment",
+    "explanation-evidence",
+    "explanation-justify",
+    "explanation-motivation",
+    "joint",
+    "mode-means",
+    "organization-phatic",
+    "organization-preparation",
+    "purpose-goal",
+    "restatement-partial",
+    "temporal-sequence",
+    "topic-question"
+  ],
+  "n_classes": 23
+}
